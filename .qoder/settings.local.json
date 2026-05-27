@@ -19,7 +19,14 @@
       "Bash(rm -rf Cargo.toml.bak src.bak)",
       "Bash(npm run build 2>&1)",
       "Bash(npm install -D @vitejs/plugin-vue-jsx 2>&1 | tail -3)",
-      "Bash(cargo check --manifest-path src-tauri/Cargo.toml 2>&1)"
+      "Bash(cargo check --manifest-path src-tauri/Cargo.toml 2>&1)",
+      "Bash(npx vite build 2>&1 | tail -15)",
+      "Bash(cd /home/vlor/projects/rust_projects/sms-bulter/src-tauri && cargo check 2>&1 | tail -20)",
+      "Bash(ls /home/vlor/projects/rust_projects/sms-bulter/index.html 2>/dev/null; ls /home/vlor/projects/rust_projects/sms-bulter/dist/index.html 2>/dev/null)",
+      "Bash(cd /home/vlor/projects/rust_projects/sms-bulter && npx vite build 2>&1 | tail -15)",
+      "Bash(cd /home/vlor/projects/rust_projects/sms-bulter/src-tauri && cargo check 2>&1 | tail -5)",
+      "Bash(npx vite build 2>&1 | tail -12)",
+      "Bash(cd /home/vlor/projects/rust_projects/sms-bulter && npx vite build 2>&1 | tail -12)"
     ]
   }
 }

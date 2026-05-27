@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "Message Butler"
+  },
+  "nav": {
+    "messages": "Messages",
+    "rules": "Rules",
+    "settings": "Settings"
+  },
+  "types": {
+    "pickup_code": "Pickup Code",
+    "verify_code": "Verify Code",
+    "payment": "Payment",
+    "logistics": "Logistics",
+    "promotion": "Promotion",
+    "other": "Other"
+  },
+  "messages": {
+    "title": "Messages",
+    "todaySummary": "Today's Messages",
+    "count": "{count} messages",
+    "typeCount": "{count}",
+    "noMessages": "No messages",
+    "empty": "No messages yet. Waiting for notifications...",
+    "emptyForType": "No messages of this type yet",
+    "code": "Code",
+    "sender": "Sender",
+    "recent": "Recent",
+    "unchecked": "Unprocessed",
+    "history": "History"
+  },
+  "rules": {
+    "title": "Rules",
+    "addRule": "Add Rule",
+    "editRule": "Edit Rule",
+    "empty": "No rules configured. Add one to start categorizing messages.",
+    "ruleName": "Rule Name",
+    "ruleNamePlaceholder": "e.g. Verify Code, Delivery Notice",
+    "keywords": "Keywords",
+    "addKeyword": "Enter keyword",
+    "add": "Add",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "languagePlaceholder": "Select language",
+    "theme": "Theme",
+    "themePlaceholder": "Select theme",
+    "themes": {
+      "light": "Light",
+      "dark": "Dark",
+      "blue": "Blue",
+      "green": "Green",
+      "purple": "Purple"
+    },
+    "notification": {
+      "title": "Notification Listener",
+      "description": "This app captures notifications from your phone/tablet via Android's Notification Listener Service. You need to grant notification access permission in system settings.",
+      "button": "Open Notification Access Settings"
+    },
+    "testNotification": {
+      "title": "Test Notification (Desktop)",
+      "description": "Simulate sending a notification message on desktop to test rule matching and categorization",
+      "sender": "Sender",
+      "body": "Message body",
+      "send": "Send Test"
+    },
+    "privacy": {
+      "title": "Privacy",
+      "description": "All data is stored locally on your device. No data is uploaded to any server. Messages and rules are stored in a local SQLite database."
+    }
+  }
+}

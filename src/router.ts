@@ -8,6 +8,11 @@ const router = createRouter({
       component: () => import('./views/MessagesView.vue'),
     },
     {
+      path: '/messages/:type',
+      name: 'messages-by-type',
+      component: () => import('./views/MessageListView.vue'),
+    },
+    {
       path: '/rules',
       component: () => import('./views/RulesView.vue'),
     },

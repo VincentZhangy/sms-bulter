@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "消息管家"
+  },
+  "nav": {
+    "messages": "消息",
+    "rules": "规则",
+    "settings": "设置"
+  },
+  "types": {
+    "pickup_code": "取件码",
+    "verify_code": "验证码",
+    "payment": "支付通知",
+    "logistics": "物流通知",
+    "promotion": "营销推广",
+    "other": "其他"
+  },
+  "messages": {
+    "title": "消息",
+    "todaySummary": "今日消息",
+    "count": "{count} 条消息",
+    "typeCount": "{count} 条",
+    "noMessages": "暂无消息",
+    "empty": "暂无消息，等待通知...",
+    "emptyForType": "该类型暂无消息",
+    "code": "提取码",
+    "sender": "发件人",
+    "recent": "最近消息",
+    "unchecked": "未处理",
+    "history": "历史记录"
+  },
+  "rules": {
+    "title": "规则",
+    "addRule": "添加规则",
+    "editRule": "编辑规则",
+    "empty": "暂无规则，添加一条开始分类消息吧",
+    "ruleName": "规则名称",
+    "ruleNamePlaceholder": "如：验证码、快递通知",
+    "keywords": "关键字",
+    "addKeyword": "输入关键字",
+    "add": "添加",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "languagePlaceholder": "选择语言",
+    "theme": "主题",
+    "themePlaceholder": "选择主题",
+    "themes": {
+      "light": "浅色",
+      "dark": "深色",
+      "blue": "蓝色",
+      "green": "绿色",
+      "purple": "紫色"
+    },
+    "notification": {
+      "title": "通知监听",
+      "description": "本应用通过 Android 通知监听服务捕获手机/平板的通知消息。您需要在系统设置中授予通知访问权限。",
+      "button": "打开通知访问设置"
+    },
+    "testNotification": {
+      "title": "测试通知（电脑端）",
+      "description": "在电脑上模拟发送一条通知消息，用于测试规则匹配和分类功能",
+      "sender": "发件人",
+      "body": "消息内容",
+      "send": "发送测试"
+    },
+    "privacy": {
+      "title": "隐私",
+      "description": "所有数据均存储在本地设备上。不会上传任何数据到服务器。消息和规则存储在本地 SQLite 数据库中。"
+    }
+  }
+}
