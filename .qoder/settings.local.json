@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which npm && npm --version && which node && node --version)",
+      "Bash(which bun 2>/dev/null; which pnpm 2>/dev/null; which cargo && cargo --version; which rustc && rustc --version)",
+      "Bash(npm list -g @tauri-apps/cli 2>/dev/null; cargo binstall --version 2>/dev/null; cargo install --list 2>/dev/null | head -20)",
+      "Bash(npm install:*)",
+      "Bash(mv Cargo.toml Cargo.toml.bak && mv src src.bak)",
+      "Bash(npm init:*)",
+      "Bash(tauri init:*)",
+      "Bash(ls -la && echo \"---\" && ls -la src-tauri/)",
+      "Bash(npm create:*)",
+      "Bash(mkdir -p temp-vite && cd temp-vite && npm create vite@latest . -- --template vue-ts 2>&1 | head -20)",
+      "Bash(mv temp-vite/* temp-vite/.* . 2>/dev/null; rm -rf temp-vite)",
+      "Bash(mkdir:*)",
+      "Bash(rm:*)",
+      "Bash(rm -f src/components/HelloWorld.vue && rm -rf src/assets)",
+      "Bash(cd /home/vlor/projects/rust_projects/sms-butler && cargo check --manifest-path src-tauri/Cargo.toml 2>&1)",
+      "Bash(rm -rf Cargo.toml.bak src.bak)",
+      "Bash(npm run build 2>&1)",
+      "Bash(npm install -D @vitejs/plugin-vue-jsx 2>&1 | tail -3)",
+      "Bash(cargo check --manifest-path src-tauri/Cargo.toml 2>&1)"
+    ]
+  }
+}
